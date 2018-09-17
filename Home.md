@@ -1,8 +1,8 @@
 # Challenges
 
 - [x] Challenge 01 - Sum "A+B" - 1 pt.
-- [ ] Challenge 02 - Sum of Several Numbers - 1 pt.
-- [ ] Challenge 03 - Sums of Pairs - 1 pt.
+- [x] Challenge 02 - Sum of Several Numbers - 1 pt.
+- [x] Challenge 03 - Sums of Pairs - 1 pt.
 - [ ] Challenge 04 - Minimum of Pairs - 2 pt.
 - [ ] Challenge 05 - Fahrenheit to Celsius - 2 pt.
 - [ ] Challenge 06 - Multiples of 3 & 5 -  2 pt.
@@ -22,7 +22,7 @@
 
 # Bonus Points
 
-+ [ ] Bonus 03 - Sums of Pairs - 2 pt.
++ [x] Bonus 03 - Sums of Pairs - 2 pt.
 + [ ] Bonus 08 - Weighted Sum of Digits - 2 pt.
 + [ ] Bonus 09 - FizzBuzz - 2 pt.
 + [ ] Bonus 10 - Fibonacci Evens Sequence - 5 pt.
